@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI PINAS | Elite AI Video Advertising Studio</title>
+  <meta name="description" content="AI-powered video advertising built for Filipino businesses. Generate high-converting video ads in minutes using local cultural insights.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Fixed Background Canvas for Cinematic Scroll Animation -->
+  <div class="canvas-container" id="canvas-container">
+    <canvas id="animation-canvas"></canvas>
+    <div class="canvas-overlay"></div>
+  </div>
+
+  <!-- Glassmorphic Loading Screen -->
+  <div id="loader-overlay" class="loader-overlay">
+    <div class="loader-card" id="loader-card">
+      <div class="loader-title" id="loader-title">AI PINAS ENGINE</div>
+      <div class="progress-text" id="progress-text">0%</div>
+      <div class="progress-container" id="progress-container">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <div class="loader-subtitle" id="loader-subtitle">Assembling high-definition creative elements...</div>
+    </div>
+  </div>
+
+  <!-- Floating Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-container">
+      <div class="navbar-brand">
+        <span class="flag-dot blue"></span>
+        <span class="flag-dot yellow"></span>
+        <span class="flag-dot red"></span>
+        <span class="brand-text">AI PINAS</span>
+      </div>
+      <nav class="navbar-links">
+        <a href="#features-section">Features</a>
+        <a href="#how-it-works-section">How It Works</a>
+        <a href="#video-showcase-section">Showcase</a>
+        <a href="#local-advantage-section">PH Edge</a>
+      </nav>
+      <div class="navbar-actions">
+        <button class="btn-theme" id="theme-toggle" title="Switch Theme Mode">
+          <i data-lucide="moon" class="nav-icon"></i>
+          <span class="theme-label">Midnight</span>
+        </button>
+        <button class="btn-primary-mini">Get Started</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Structural Studio Grid Lines (Overlay) -->
+  <div class="architectural-grid">
+    <div class="grid-line line-1"></div>
+    <div class="grid-line line-2"></div>
+    <div class="grid-line line-3"></div>
+    <div class="grid-line line-4"></div>
+  </div>
+
+  <!-- Main Website Content scrolling over fixed canvas -->
+  <main class="content-wrapper">
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero-section">
+      <div class="hero-studio-label left font-mono">EDITION // 2026.VOL.02 // PINAS</div>
+      <div class="hero-studio-label right font-mono text-blue-500">CREATIVE CODE & STUDIO</div>
+
+      <div class="hero-content scroll-reveal">
+        <!-- Stark Badge -->
+        <div class="hero-badge animate-pulse-badge">
+          <span class="badge-dot"></span>
+          <span class="badge-text" id="hero-badge-text">🇵🇭 AI PINAS | Next-Generation AI Video Ads for the Philippines ⚡</span>
+          <i data-lucide="arrow-right" class="badge-arrow"></i>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="hero-headline">
+          Turn Ideas Into <br>
+          <span class="hero-accent">
+            High-Converting
+            <span class="accent-underline"></span>
+          </span><br>
+          Video Ads
+        </h1>
+
+        <!-- Subheadline and Actions -->
+        <div class="hero-footer-grid">
+          <div class="hero-subheadline-col">
+            <p class="hero-subheadline">
+              AI-powered video advertising built for Filipino businesses — faster, smarter, and more effective.
+            </p>
+          </div>
+
+          <div class="hero-meta-col">
+            <div class="divider-horizontal"></div>
+            <div class="hero-meta-flex">
+              <div class="meta-item">
+                <span class="meta-label">Target Wave</span>
+                <span class="meta-value">Global Markets (Asia-Pacific)</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Curated by</span>
+                <span class="meta-value">AI Pinas Network</span>
+              </div>
+              <div class="meta-actions">
+                <button class="btn-primary">Get Started</button>
+                <a href="#video-showcase-section" class="btn-secondary">Watch Demo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Minimal Trust Badges -->
+        <div class="hero-trust-list">
+          <div class="trust-item"><span class="trust-dot blue"></span> No credit card required</div>
+          <div class="trust-item"><span class="trust-dot yellow"></span> 7-day free trial on active launch</div>
+          <div class="trust-item"><span class="trust-dot red"></span> Cancel anytime on one-click</div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Indicator inside Hero -->
+      <div class="scroll-indicator" id="scroll-indicator">
+        <div class="scroll-label">Scroll to explore</div>
+        <div class="scroll-icon">
+          <div class="scroll-wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: WHY CHOOSE US (FEATURE GRID) -->
+    <section class="features-section" id="features-section">
+      <!-- Section Header -->
+      <div class="section-header scroll-reveal">
+        <div class="header-col-left">
+          <span class="section-num font-mono">01 // WHY CHOOSE US</span>
+          <h2 class="section-title">Why Choose <br>AI Pinas Creatives</h2>
+        </div>
+        <div class="header-col-right">
+          <p class="section-desc">
+            Turn ideas into high-converting video ads using next-generation speed, Philippine cultural depth, and mathematical optimization loops.
+          </p>
+        </div>
+      </div>
+
+      <!-- Features Cards Grid -->
+      <div class="features-grid scroll-reveal">
+        
+        <!-- CARD 1: AI-Powered Speed -->
+        <div class="feature-card" id="card-speed">
+          <div class="card-num font-mono">01</div>
+          <div class="card-header">
+            <h3 class="card-title">AI-Powered Speed</h3>
+            <span class="card-pill font-mono">Featured 1 🚀</span>
+          </div>
+          <p class="card-tagline">
+            Create professional video ads in minutes, not days. Our AI automates scripting, editing, and optimization.
+          </p>
+          
+          <!-- Card Widget Area -->
+          <div class="card-widget">
+            <div class="speed-controls">
+              <div class="speed-tabs">
+                <button class="speed-tab active" data-cat="ecommerce">E-Comm</button>
+                <button class="speed-tab" data-cat="coffeeshop">Café</button>
+                <button class="speed-tab" data-cat="startup">SaaS</button>
+              </div>
+              <button class="btn-widget-action" id="rewrite-concept-btn">
+                <i data-lucide="refresh-cw" class="widget-icon" id="rewrite-icon"></i>
+                Rewrite
+              </button>
+            </div>
+            
+            <div class="widget-display-board" id="concept-board">
+              <div class="board-header">
+                <span class="board-topic font-mono" id="concept-topic">Eco-Friendly Footwear AD</span>
+                <span class="board-duration font-mono" id="concept-duration">15s Duration</span>
+              </div>
+              <div class="board-content">
+                <div class="board-section">
+                  <span class="board-section-label">Scroll-Stopping Hook</span>
+                  <p class="board-text" id="concept-hook">🚨 STOP SCROLLING: Why 87% of sneaker heads are switching to biodegradable knit!</p>
+                </div>
+                <div class="board-section">
+                  <span class="board-section-label">Visual Direction</span>
+                  <p class="board-text small" id="concept-direction">Fast-cut ultra-HD macro zoom on recycled material knitting structure, dissolving to active footsteps walking down a modern sunny high-street.</p>
+                </div>
+                <div class="board-section voiceover">
+                  <i data-lucide="volume-2" class="voiceover-icon"></i>
+                  <p class="board-text italic" id="concept-voiceover">Energetic and crisp: 'The shoes of the decade are finally here. Meet the AI-optimized knit, ready to outlast your daily run...'</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2: Built for PH -->
+        <div class="feature-card" id="card-ph-market">
+          <div class="card-num font-mono">02</div>
+          <div class="card-header">
+            <h3 class="card-title">Built for the PH Market</h3>
+            <span class="card-pill font-mono">Featured 2 🎯</span>
+          </div>
+          <p class="card-tagline">
+            We understand Filipino audiences. Our system adapts language, culture, and trends to ensure your ads connect locally.
+          </p>
+          
+          <div class="card-widget">
+            <div class="region-tabs">
+              <button class="region-tab active" data-idx="0">MNL</button>
+              <button class="region-tab" data-idx="1">CEB</button>
+              <button class="region-tab" data-idx="2">DVO</button>
+              <button class="region-tab" data-idx="3">ILO</button>
+            </div>
+            
+            <div class="map-mockup">
+              <!-- World Silhouette Grid lines -->
+              <div class="map-grid-lines">
+                <span class="grid-row"></span>
+                <span class="grid-row"></span>
+                <span class="grid-row"></span>
+              </div>
+              
+              <div class="map-content">
+                <div class="map-left-col">
+                  <span class="map-label font-mono">Region Target</span>
+                  <span class="map-value" id="region-name">Manila HQ</span>
+                  <span class="map-status">
+                    <span class="status-ping"></span>
+                    Localizing active broadcast waves
+                  </span>
+                </div>
+                <div class="map-right-col text-right">
+                  <span class="map-reach-val" id="region-reach">5.2M+</span>
+                  <span class="map-label font-mono">Audience Reach</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="region-stats-grid">
+              <div class="stat-mini-box">
+                <span class="mini-label font-mono">Conversion Rate</span>
+                <span class="mini-value" id="region-conversion">6.8%</span>
+              </div>
+              <div class="stat-mini-box">
+                <span class="mini-label font-mono">Brand Retention</span>
+                <span class="mini-value text-yellow" id="region-retention">85%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3: Performance Results -->
+        <div class="feature-card" id="card-performance">
+          <div class="card-num font-mono">03</div>
+          <div class="card-header">
+            <h3 class="card-title">Performance Results</h3>
+            <span class="card-pill font-mono">Featured 3 📈</span>
+          </div>
+          <p class="card-tagline">
+            Every video is optimized for ROI. We use data insights to maximize reach, clicks, and conversion rates.
+          </p>
+          
+          <div class="card-widget">
+            <div class="slider-row">
+              <span class="slider-label font-mono">Budget Optimality: <span class="highlight-val" id="ctr-factor-display">1.2x</span></span>
+              <input type="range" min="0.8" max="2.2" step="0.1" value="1.2" class="widget-slider" id="ctr-factor-slider">
+            </div>
+            
+            <div class="chart-mockup">
+              <div class="chart-header">
+                <span class="chart-label font-mono">CTR Uplift Curve</span>
+                <span class="chart-badge" id="ctr-lift-badge">⚡ +38% Lift</span>
+              </div>
+              
+              <!-- Custom Graphic Chart using standard Canvas/SVG concept rendered dynamically -->
+              <div class="chart-container">
+                <svg class="chart-svg" viewBox="0 0 100 40" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="chart-glow-gradient" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.25"/>
+                      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <!-- Filled Path -->
+                  <path id="chart-area-path" d="M 0 40 Q 25 24 50 18 T 100 2 Z" fill="url(#chart-glow-gradient)"/>
+                  <!-- Stoked Line -->
+                  <path id="chart-line-path" d="M 0 40 Q 25 24 50 18 T 100 2" fill="none" stroke="#ef4444" stroke-width="2.5" stroke-linecap="round"/>
+                  <!-- Pulsing dot -->
+                  <circle id="chart-dot" cx="100" cy="2" r="3" fill="#f1a400" />
+                </svg>
+              </div>
+              
+              <div class="chart-footer font-mono">
+                <span>Week 1</span>
+                <span>Week 2</span>
+                <span>Week 3</span>
+                <span>Optimized Live</span>
+              </div>
+            </div>
+            <p class="widget-footer-text">*Proprietary neural modeling dynamically aligns video pacing with user click profiles.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 2: HOW IT WORKS (Timeline sequence + Sandbox) -->
+    <section class="how-it-works-section" id="how-it-works-section">
+      <!-- Section Header -->
+      <div class="section-header scroll-reveal">
+        <div class="header-col-left">
+          <span class="section-num font-mono text-red">02 // SYSTEM SEQUENCE</span>
+          <h2 class="section-title">HOW IT WORKS</h2>
+        </div>
+        <div class="header-col-right">
+          <p class="section-desc">
+            Go from a simple text prompt to a fully produced high-converting video ad campaign in four steps. Engineered specifically to convert local social media traffic.
+          </p>
+        </div>
+      </div>
+
+      <!-- Sandbox Stepper Content Layout -->
+      <div class="stepper-layout scroll-reveal">
+        
+        <!-- Steps List (Left) -->
+        <div class="stepper-controls" id="stepper-list">
+          <div class="step-control-card active" data-step="1">
+            <span class="step-side-bar blue"></span>
+            <span class="step-number font-mono">01</span>
+            <div class="step-text-wrap">
+              <h4 class="step-title">Input details & idea</h4>
+              <p class="step-desc">Describe your product, highlight key offers, or paste a website link in plain Taglish or English.</p>
+            </div>
+          </div>
+          <div class="step-control-card" data-step="2">
+            <span class="step-side-bar yellow"></span>
+            <span class="step-number font-mono">02</span>
+            <div class="step-text-wrap">
+              <h4 class="step-title">AI generates video</h4>
+              <p class="step-desc">Our localized engine creates human-like scripts, selects visual trends, and pairs voiceovers instantly.</p>
+            </div>
+          </div>
+          <div class="step-control-card" data-step="3">
+            <span class="step-side-bar red"></span>
+            <span class="step-number font-mono">03</span>
+            <div class="step-text-wrap">
+              <h4 class="step-title">Optimize & customize</h4>
+              <p class="step-desc">Perfect the hooks, adjust styling guidelines, or change color accents seamlessly with immediate live preview.</p>
+            </div>
+          </div>
+          <div class="step-control-card" data-step="4">
+            <span class="step-side-bar green"></span>
+            <span class="step-number font-mono">04</span>
+            <div class="step-text-wrap">
+              <h4 class="step-title">Launch globally</h4>
+              <p class="step-desc">Export high-converting vertical and landscape videos ready for TikTok, Facebook Ads, and Reels.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Phone Simulator Widget (Right) -->
+        <div class="sandbox-container">
+          <div class="phone-simulator">
+            <div class="phone-camera-notch"></div>
+            
+            <!-- Phone Screen Area -->
+            <div class="phone-screen">
+              <div class="phone-top-bar font-mono">
+                <span>9:41 AM</span>
+                <span>AI_PINAS_GEN_V2</span>
+              </div>
+              
+              <!-- Screen Screens wrapped in relative container -->
+              <div class="phone-content-view">
+                
+                <!-- Screen 1: Input details -->
+                <div class="screen-view active" id="phone-screen-1">
+                  <div class="screen-indicator-header">
+                    <i data-lucide="sparkles" class="icon-blue"></i>
+                    <span class="indicator-tag font-mono">CREATIVE SEED</span>
+                  </div>
+                  <h4 class="screen-title">Enter Your Idea</h4>
+                  <p class="screen-desc">Let's prototype your next social media video advertisement campaign.</p>
+                  
+                  <div class="phone-textarea-wrapper">
+                    <textarea class="phone-textarea" id="phone-textarea-input">Best Mango Shake in Cebu, 20% Off this weekend!</textarea>
+                  </div>
+                  <div class="phone-tip">💡 Tip: Keep it natural!</div>
+                </div>
+
+                <!-- Screen 2: Processing Render -->
+                <div class="screen-view" id="phone-screen-2">
+                  <div class="phone-spinner-container">
+                    <div class="spinner-ring"></div>
+                  </div>
+                  <span class="spinner-text font-mono active-pulse">GENERATING HIGH-CONVERTING SCRIPT...</span>
+                  
+                  <div class="terminal-box font-mono">
+                    <div class="terminal-line">&gt; analyzing demographic hook... ok</div>
+                    <div class="terminal-line">&gt; localizing cultural terms... Taglish opt.</div>
+                    <div class="terminal-line">&gt; composing audio overlay... ready</div>
+                  </div>
+                </div>
+
+                <!-- Screen 3: Refine & dials -->
+                <div class="screen-view" id="phone-screen-3">
+                  <div class="screen-indicator-header">
+                    <i data-lucide="sliders" class="icon-red"></i>
+                    <span class="indicator-tag font-mono">FINE-TUNE HUD</span>
+                  </div>
+                  <h4 class="screen-title-small">Aesthetic Accent Controller</h4>
+                  
+                  <div class="dial-controls-group">
+                    <div class="dial-control-item">
+                      <div class="dial-label-row font-mono">
+                        <span>VIBRANCY INDEX</span>
+                        <span id="vibrancy-value-display">120%</span>
+                      </div>
+                      <input type="range" min="1" max="20" value="12" class="dial-slider" id="vibrancy-slider">
+                    </div>
+                    
+                    <div class="dial-control-item">
+                      <div class="dial-label-row font-mono">
+                        <span>TEMPO (SPEED OPT.)</span>
+                        <span>SHORT (15s)</span>
+                      </div>
+                      <div class="dial-button-row">
+                        <button class="dial-btn active">15s</button>
+                        <button class="dial-btn">35s</button>
+                        <button class="dial-btn">60s</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Screen 4: Success exporting -->
+                <div class="screen-view text-center-view" id="phone-screen-4">
+                  <div class="success-icon-badge">
+                    <i data-lucide="check" class="success-check-icon"></i>
+                  </div>
+                  <div class="success-text-group">
+                    <h4 class="screen-title-small text-white">EXPORT READY</h4>
+                    <p class="screen-desc-mini">High conversion optimization score: 98%</p>
+                  </div>
+                  
+                  <button class="phone-btn-submit" id="phone-action-btn">🚀 RUN ADS CAMPAIGN</button>
+                </div>
+
+              </div>
+
+              <!-- Fixed Bottom Video Preview Panel -->
+              <div class="phone-bottom-preview-card">
+                <div class="preview-graphic-thumb">
+                  <i data-lucide="video" class="thumb-video-icon"></i>
+                  <div class="thumb-tint"></div>
+                </div>
+                <div class="preview-text-col">
+                  <div class="preview-title truncate" id="phone-bottom-title">Best Mango Shake in Cebu, 20% Off...</div>
+                  <div class="preview-status font-mono">
+                    <span class="status-dot-red"></span>
+                    <span>AUDIO STRETCHED</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Phone Bottom Navigation Actions -->
+            <div class="phone-bottom-nav font-mono">
+              <span id="phone-step-counter">STEP 01 / 04</span>
+              <button class="phone-nav-next-btn" id="phone-next-step-trigger">
+                NEXT STEP <i data-lucide="arrow-right" class="nav-next-arrow"></i>
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 3: VIDEO SHOWCASE -->
+    <section class="video-showcase-section" id="video-showcase-section">
+      <!-- Section Header -->
+      <div class="section-header scroll-reveal">
+        <div class="header-col-left">
+          <span class="section-num font-mono text-blue">03 // VIDEO SHOWCASE</span>
+          <h2 class="section-title">PROVEN RESULTS <br>FOR FILIPINO BRANDS</h2>
+        </div>
+        <div class="header-col-right">
+          <p class="section-desc">
+            Explore real interactive examples of high-definition vertical video campaigns designed to capture Filipino hearts, driving high conversion loops on standard mobile feeds.
+          </p>
+        </div>
+      </div>
+
+      <!-- Categories Filter Tabs -->
+      <div class="showcase-tabs scroll-reveal" id="showcase-filter-bar">
+        <button class="showcase-tab active" data-filter="all">All Sectors</button>
+        <button class="showcase-tab" data-filter="food">F&B (Kapihan)</button>
+        <button class="showcase-tab" data-filter="fashion">E-Comm & Lifestyle</button>
+        <button class="showcase-tab" data-filter="tech">Local Tech SaaS</button>
+      </div>
+
+      <!-- Video Grid -->
+      <div class="videos-grid scroll-reveal" id="videos-grid">
+        
+        <!-- Video 1 -->
+        <div class="video-card scroll-reveal" data-sector="food" id="vid-1">
+          <div class="video-player-frame border-yellow bg-gradient-amber">
+            <div class="video-scanlines"></div>
+            <div class="video-top-metadata font-mono">
+              <span class="meta-tag">FILIPINO TARGET // ACTIVE</span>
+              <span class="meta-time">15s</span>
+            </div>
+            
+            <div class="player-simulation-indicator" id="sim-indicator-vid-1">
+              <div class="spinner-ring blue"></div>
+              <span class="simulation-tag font-mono">SIMULATED STREAMING</span>
+            </div>
+
+            <div class="video-player-details">
+              <span class="video-brand-name text-yellow">Manila Roast Coffee</span>
+              <h4 class="video-tagline" id="tagline-vid-1">Grown in Benguet. Roasted in Manila. AI Optimized.</h4>
+              
+              <div class="video-feed-stats font-mono">
+                <span class="stats-item"><i data-lucide="heart" class="icon-red-fill"></i> 124K views</span>
+                <span class="stats-divider">•</span>
+                <span>Taglish AI Script</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video-metrics-panel">
+            <div class="metrics-header">
+              <span class="metrics-tag font-mono">Aesthetic Metrics</span>
+              <span class="metrics-badge green font-mono">+65% CTR Lift</span>
+            </div>
+            <div class="metrics-data-grid">
+              <div class="data-mini-box">
+                <span class="data-label font-mono">Avg Click Rate</span>
+                <span class="data-value">4.8%</span>
+              </div>
+              <div class="data-mini-box">
+                <span class="data-label font-mono">Engagement Score</span>
+                <span class="data-value text-blue">EXCELLENT</span>
+              </div>
+            </div>
+            <button class="btn-play-trigger" data-vid="vid-1">
+              <i data-lucide="play" class="play-btn-icon"></i>
+              <span class="play-btn-label">Watch Demo Ad</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Video 2 -->
+        <div class="video-card scroll-reveal" data-sector="fashion" id="vid-2">
+          <div class="video-player-frame border-blue bg-gradient-blue">
+            <div class="video-scanlines"></div>
+            <div class="video-top-metadata font-mono">
+              <span class="meta-tag">FILIPINO TARGET // ACTIVE</span>
+              <span class="meta-time">12s</span>
+            </div>
+
+            <div class="player-simulation-indicator" id="sim-indicator-vid-2">
+              <div class="spinner-ring blue"></div>
+              <span class="simulation-tag font-mono">SIMULATED STREAMING</span>
+            </div>
+
+            <div class="video-player-details">
+              <span class="video-brand-name text-blue-color">Boracay Sunsets Clothing</span>
+              <h4 class="video-tagline" id="tagline-vid-2">Island culture in high-definition native format.</h4>
+              
+              <div class="video-feed-stats font-mono">
+                <span class="stats-item"><i data-lucide="heart" class="icon-red-fill"></i> 88K views</span>
+                <span class="stats-divider">•</span>
+                <span>Taglish AI Script</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video-metrics-panel">
+            <div class="metrics-header">
+              <span class="metrics-tag font-mono">Aesthetic Metrics</span>
+              <span class="metrics-badge green font-mono">+78% CTR Lift</span>
+            </div>
+            <div class="metrics-data-grid">
+              <div class="data-mini-box">
+                <span class="data-label font-mono">Avg Click Rate</span>
+                <span class="data-value">5.2%</span>
+              </div>
+              <div class="data-mini-box">
+                <span class="data-label font-mono">Engagement Score</span>
+                <span class="data-value text-blue">EXCELLENT</span>
+              </div>
+            </div>
+            <button class="btn-play-trigger" data-vid="vid-2">
+              <i data-lucide="play" class="play-btn-icon"></i>
+              <span class="play-btn-label">Watch Demo Ad</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Video 3 -->
+        <div class="video-card scroll-reveal" data-sector="tech" id="vid-3">
+          <div class="video-player-frame border-red bg-gradient-red">
+            <div class="video-scanlines"></div>
+            <div class="video-top-metadata font-mono">
+              <span class="meta-tag">FILIPINO TARGET // ACTIVE</span>
+              <span class="meta-time">30s</span>
+            </div>
+
+            <div class="player-simulation-indicator" id="sim-indicator-vid-3">
+              <div class="spinner-ring blue"></div>
+              <span class="simulation-tag font-mono">SIMULATED STREAMING</span>
+            </div>
+
+            <div class="video-player-details">
+              <span class="video-brand-name text-red">Sari-Sari Digital SaaS</span>
+              <h4 class="video-tagline" id="tagline-vid-3">Sari-Sari inventory tracking made extremely fast.</h4>
+              
+              <div class="video-feed-stats font-mono">
+                <span class="stats-item"><i data-lucide="heart" class="icon-red-fill"></i> 210K views</span>
+                <span class="stats-divider">•</span>
+                <span>Taglish AI Script</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="video-metrics-panel">
+            <div class="metrics-header">
+              <span class="metrics-tag font-mono">Aesthetic Metrics</span>
+              <span class="metrics-badge green font-mono">+91% CTR Lift</span>
+            </div>
+            <div class="metrics-data-grid">
+              <div class="data-mini-box">
+                <span class="data-label font-mono">Avg Click Rate</span>
+                <span class="data-value">6.1%</span>
+              </div>
+              <div class="data-mini-box">
+                <span class="data-label font-mono">Engagement Score</span>
+                <span class="data-value text-blue">EXCELLENT</span>
+              </div>
+            </div>
+            <button class="btn-play-trigger" data-vid="vid-3">
+              <i data-lucide="play" class="play-btn-icon"></i>
+              <span class="play-btn-label">Watch Demo Ad</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 4: LOCAL ADVANTAGE -->
+    <section class="local-advantage-section" id="local-advantage-section">
+      <!-- Flag Ribbon Divider -->
+      <div class="flag-ribbon-bar">
+        <div class="ribbon-segment blue"></div>
+        <div class="ribbon-segment yellow"></div>
+        <div class="ribbon-segment red"></div>
+      </div>
+
+      <!-- Section Header -->
+      <div class="section-header scroll-reveal">
+        <div class="header-col-left">
+          <span class="section-num font-mono text-yellow">04 // THE LOCAL ADVANTAGE</span>
+          <h2 class="section-title">BUILT FOR <br>THE PHILIPPINES</h2>
+        </div>
+        <div class="header-col-right">
+          <p class="section-desc">
+            Avoid generic translations and standard Western layouts. AI Pinas Creatives structures your communication with native visual accents and authentic customer phrasing.
+          </p>
+        </div>
+      </div>
+
+      <!-- Advantage Cards Grid -->
+      <div class="advantages-grid scroll-reveal">
+        
+        <!-- Advantage 1 -->
+        <div class="advantage-card scroll-reveal">
+          <div class="adv-num font-mono">01</div>
+          <span class="adv-tag font-mono text-blue-color">LINGUISTIC DEPT</span>
+          <h4 class="adv-title">Language-aware AI</h4>
+          <p class="adv-desc">
+            Our engine communicates naturally. Seamlessly alternate between formal English, deep Tagalog, or typical daily Taglish slang to align with your brand voice.
+          </p>
+          <div class="adv-footer font-mono">
+            <i data-lucide="map-pin" class="pin-icon"></i>
+            <span>ACTIVE REGION: PH CORE</span>
+          </div>
+        </div>
+
+        <!-- Advantage 2 -->
+        <div class="advantage-card scroll-reveal">
+          <div class="adv-num font-mono">02</div>
+          <span class="adv-tag font-mono text-yellow">CULTURAL ANCHOR</span>
+          <h4 class="adv-title">Cultural relevance</h4>
+          <p class="adv-desc">
+            Craft templates pre-loaded with local humor, conversational vibes, trending cultural dynamics, and deep respect for Filipino values.
+          </p>
+          <div class="adv-footer font-mono">
+            <i data-lucide="map-pin" class="pin-icon"></i>
+            <span>ACTIVE REGION: PH CORE</span>
+          </div>
+        </div>
+
+        <!-- Advantage 3 -->
+        <div class="advantage-card scroll-reveal">
+          <div class="adv-num font-mono">03</div>
+          <span class="adv-tag font-mono text-red">COMMERCE ENGINE</span>
+          <h4 class="adv-title">Market-focused targeting</h4>
+          <p class="adv-desc">
+            Optimized files made to stream beautifully even during poor bandwidth. Seamless integration with regional shipping, COD terms, and GCash checkouts.
+          </p>
+          <div class="adv-footer font-mono">
+            <i data-lucide="map-pin" class="pin-icon"></i>
+            <span>ACTIVE REGION: PH CORE</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 5: TRUSTED BY (Partners) -->
+    <section class="trusted-by-section" id="trusted-by-section">
+      <div class="trusted-container scroll-reveal">
+        <div class="trusted-label-col">
+          <span class="trusted-num font-mono">03 // PARTNER ECOSYSTEM</span>
+          <span class="trusted-desc">Trusted by pioneering design firms & agencies worldwide.</span>
+        </div>
+        
+        <!-- Logo list -->
+        <div class="trusted-logos-list">
+          <div class="logo-item" title="ACME">
+            <svg class="logo-svg" viewBox="0 0 120 30" fill="currentColor">
+              <path d="M15 5 L25 25 L5 25 Z" class="svg-blue" />
+              <text x="35" y="21" font-family="Outfit, sans-serif" font-weight="800" font-size="16" letter-spacing="0.05em">ACME</text>
+            </svg>
+          </div>
+          <div class="logo-item" title="LUMEN">
+            <svg class="logo-svg" viewBox="0 0 120 30" fill="currentColor">
+              <circle cx="15" cy="15" r="7" stroke="currentColor" stroke-width="2.5" fill="none" class="svg-yellow" />
+              <line x1="15" y1="5" x2="15" y2="25" stroke="currentColor" stroke-width="1.5" class="svg-yellow" />
+              <line x1="5" y1="15" x2="25" y2="15" stroke="currentColor" stroke-width="1.5" class="svg-yellow" />
+              <text x="35" y="21" font-family="Outfit, sans-serif" font-weight="500" font-size="15" letter-spacing="0.2em">LUMEN</text>
+            </svg>
+          </div>
+          <div class="logo-item" title="NOVA">
+            <svg class="logo-svg" viewBox="0 0 120 30" fill="currentColor">
+              <path d="M5 15 L15 5 L25 15 L15 25 Z" class="svg-red" />
+              <text x="35" y="21" font-family="Outfit, sans-serif" font-weight="700" font-size="15" letter-spacing="0.1em">NOVA</text>
+            </svg>
+          </div>
+          <div class="logo-item" title="PULSE">
+            <svg class="logo-svg" viewBox="0 0 120 30" fill="currentColor">
+              <path d="M5 15 L10 15 L13 8 L17 22 L20 15 L25 15" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" class="svg-blue-light" />
+              <text x="35" y="21" font-family="Outfit, sans-serif" font-weight="900" font-size="15" letter-spacing="0.15em">PULSE</text>
+            </svg>
+          </div>
+          <div class="logo-item" title="ATELIER">
+            <svg class="logo-svg" viewBox="0 0 120 30" fill="currentColor">
+              <circle cx="15" cy="15" r="3" class="svg-yellow" />
+              <circle cx="15" cy="15" r="8" stroke="currentColor" stroke-width="1" fill="none" class="svg-slate" />
+              <text x="32" y="20" font-family="Outfit, sans-serif" font-weight="400" font-size="15" font-style="italic" letter-spacing="0.05em">atelier</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: FINAL CTA -->
+    <section class="final-cta-section" id="final-cta-section">
+      <div class="cta-card scroll-reveal">
+        <div class="cta-grid-lines"></div>
+        <span class="cta-tag font-mono">ACTIVATE PERFORMANCE // NOW</span>
+        <h2 class="cta-headline">Turn Your Ideas <br>Into Results</h2>
+        <p class="cta-desc">
+          Start creating high-performing video ads today with AI Pinas Creatives. Reach more local consumers and convert traffic at scale.
+        </p>
+        
+        <div class="cta-buttons">
+          <button class="btn-primary-large">
+            Get Started Now
+            <i data-lucide="arrow-right" class="btn-icon"></i>
+          </button>
+          <a href="#video-showcase-section" class="btn-secondary-large">
+            <i data-lucide="play" class="btn-icon text-yellow"></i>
+            Watch Promo Ads
+          </a>
+        </div>
+        
+        <div class="cta-foot-metadata font-mono">
+          <span>● No Credit Card Required</span>
+          <span>● Instant Campaign Ready</span>
+          <span>● Localized in Manila, PH</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer-banner" id="footer-banner">
+      <div class="footer-container">
+        
+        <!-- Footer Top Title -->
+        <div class="footer-header">
+          <span class="footer-num font-mono">05 // SIGN OFF & CONNECT</span>
+          <h2 class="footer-title">ELITE AI VIDEO ADVERTISING STUDIO</h2>
+          <div class="footer-subtitle font-mono">CURATED EXPERIENCES // FOR GLOBAL MARKS</div>
+        </div>
+
+        <!-- Links Grid -->
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-col-header">
+              <span class="col-num font-mono">05</span>
+              <h5 class="col-title">Product</h5>
+            </div>
+            <ul class="footer-links-list">
+              <li><a href="#">AI Generation</a></li>
+              <li><a href="#">Dynamic Ad Rendering</a></li>
+              <li><a href="#">Engagement Predictor</a></li>
+              <li><a href="#">Pricing Plans</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-col">
+            <div class="footer-col-header">
+              <span class="col-num font-mono">06</span>
+              <h5 class="col-title">Resources</h5>
+            </div>
+            <ul class="footer-links-list">
+              <li><a href="#">Video Strategy Guide</a></li>
+              <li><a href="#">ROI Calculator</a></li>
+              <li><a href="#">Case Studies</a></li>
+              <li><a href="#">AI Ethics Code</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <div class="footer-col-header">
+              <span class="col-num font-mono">07</span>
+              <h5 class="col-title">Company</h5>
+            </div>
+            <ul class="footer-links-list">
+              <li><a href="#">About AI Pinas</a></li>
+              <li><a href="#">Global Brand Story</a></li>
+              <li><a href="#">Careers ⚡</a></li>
+              <li><a href="#">Inquiries</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col newsletter-col">
+            <div class="footer-col-header">
+              <span class="col-num font-mono">08</span>
+              <h5 class="col-title">Newsletter</h5>
+            </div>
+            <p class="newsletter-text">
+              Join next-generation conversion lines. Subscribe to our studio insights newsletter list.
+            </p>
+            <div class="newsletter-flex">
+              <input type="email" placeholder="SUBMIT EMAIL" class="newsletter-input" id="newsletter-email">
+              <button class="btn-newsletter-join" id="newsletter-btn">JOIN</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Footer Bottom legalities -->
+        <div class="footer-bottom">
+          <div class="legal-left">
+            <span class="legal-brand">AI PINAS CREATIVES</span>
+            <span class="legal-copy">© 2026 ALL RIGHTS RESERVED.</span>
+          </div>
+          
+          <div class="legal-right">
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+            <span class="legal-separator">|</span>
+            <div class="social-icons">
+              <i data-lucide="mail" class="social-icon"></i>
+              <i data-lucide="github" class="social-icon"></i>
+              <i data-lucide="globe" class="social-icon"></i>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

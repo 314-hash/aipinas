@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Cinzel:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", "Cinzel", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom design definitions for Artistic Flair theme mapping */
+.bg-artistic-light {
+  background-color: #FFFFFF;
+}
+
+.text-artistic-dark {
+  color: #1A1A1A;
+}
+
+/* Zero / Brutalist structural items */
+.brutalist-border-light {
+  border-color: rgba(26, 26, 26, 0.1);
+}
+
+.brutalist-border-dark {
+  border-color: rgba(249, 249, 247, 0.1);
+}
+
+/* Custom layout guide lines */
+.grid-line-vertical {
+  width: 1px;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  pointer-events: none;
+}
+
+.glow-btn {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Custom clean selection using White, Yellow, Red, and Blue */
+::selection {
+  background: #2563EB; /* Blue */
+  color: #FFFFFF;      /* White */
+}
+
+.dark ::selection {
+  background: #FACC15; /* Yellow */
+  color: #000000;
+}
+
